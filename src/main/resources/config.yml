@@ -1,0 +1,22 @@
+# Nick gracza, którego skin ma mieć głowa kelnera (np. nick z dobrym skinem kelnera).
+# Puste = czarna skórzana czapka.
+skin: ""
+
+# Domyślna nazwa nad głową (kolory przez &)
+display-name: "&f&lKelner"
+
+# Co kelner trzyma w ręce (taca/napój): np. BOWL, COOKIE, GLASS_BOTTLE, BREAD, CAKE
+main-hand: BOWL
+
+# Prędkość chodzenia (1.0 = normalna prędkość zombie, mniej = spokojniej)
+speed: 0.8
+
+# Ile sekund kelner stoi przy każdym punkcie trasy (stolik)
+pause-seconds: 5
+
+# Teksty po kliknięciu prawym przyciskiem w kelnera (losowy)
+messages:
+  - "&eWitamy! Zapraszamy do stołu."
+  - "&eSmacznego i wesołych świąt!"
+  - "&eCzy mogę coś podać?"
+  - "&ePrzepraszam, spieszę się z zamówieniem!"
